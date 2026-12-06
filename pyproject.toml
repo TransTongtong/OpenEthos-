@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "openethos"
-version = "2.0.1"
+version = "2.1.0"
 description = "Emotion and persona layer for any LLM: portable across Claude, GPT, Gemini, DeepSeek via MCP / OpenAI-compatible gateway / plain prompt."
 readme = "README.md"
 license = { text = "MIT" }
