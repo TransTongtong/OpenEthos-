@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openethos"
+version = "2.0.1"
+description = "Emotion and persona layer for any LLM: portable across Claude, GPT, Gemini, DeepSeek via MCP / OpenAI-compatible gateway / plain prompt."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["llm", "emotion", "persona", "mcp", "agent", "gateway", "openai-compatible"]
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/"
+
+[project.scripts]
+openethos = "openethos.cli:main"
+
+[tool.setuptools]
+packages = ["openethos", "openethos.engine"]
+
+[tool.setuptools.package-data]
+openethos = ["prompts/*.md", "assets/*.json"]
